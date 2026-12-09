@@ -1,0 +1,29 @@
+## Student Search & Tools:
+
+1. Find student with ID 1
+2. Search for student named Ruchi
+3. Show me all students in the database
+4. How many students are registered?
+5. Add a student named Rahul, course Django, email rahul@example.com
+
+## Resources
+
+6. Give me the student database summary
+7. Show all student records
+8. Give me course-wise student count
+9. How many students are enrolled in Python?
+
+## Prompts + AI Reports
+
+10. Prepare a summary of Python students
+11. Prepare a summary of Django students
+12. Prepare a report for Ruchi
+13. Generate a report for Rahul
+14. Give me an overview of all students and their courses
+
+## Combined / Multi-step Queries
+
+15. Find Ruchi and tell me which course she is enrolled in.
+16. Check the total number of students and prepare a database summary.
+17. Find all Python students and prepare a course summary.
+18. Search for student with ID 2 and prepare a student report.
